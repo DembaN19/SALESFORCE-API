@@ -1,0 +1,1 @@
+SELECT Id, Entity__c, Customer_Novus__c, Customer_SF__c FROM Mapping_Customer__mdt

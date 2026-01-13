@@ -1,0 +1,1 @@
+SELECT Id, User_External_Id__c, IsActive from user WHERE IsActive = true

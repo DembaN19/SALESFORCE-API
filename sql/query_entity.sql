@@ -1,0 +1,1 @@
+SELECT Id, Entity_Name__c, Entity_Code_SF__c FROM Mapping_Entity__mdt

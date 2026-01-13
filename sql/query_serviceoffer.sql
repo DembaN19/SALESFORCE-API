@@ -1,0 +1,1 @@
+SELECT Id, Entity__c, ODS_IN_NV__c, ODS_IN_SF__c FROM Mapping_ODS__mdt

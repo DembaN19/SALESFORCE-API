@@ -1,0 +1,1 @@
+SELECT Id, Entity__c, Matricule_NV__c, Matricule_SF__c FROM Mapping_Matricule__mdt
